@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/praful-wordmark.gif" width="100%" alt="Praful" />
+  <img src="./praful-wordmark.gif" width="100%" alt="Praful" />
 </p>
 
 ### 👋 Hey, I'm Praful Mohite
