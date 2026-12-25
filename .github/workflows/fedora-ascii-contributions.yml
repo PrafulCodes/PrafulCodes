@@ -1,0 +1,40 @@
+name: Refresh Fedora ASCII contributions
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fedora-ascii-contributions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - name: Generate SVG from public contribution calendar
+        run: python3 scripts/fedora_contributions.py --username PrafulCodes
+
+      - name: Commit changed contribution graph
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- fedora-ascii-contributions.svg
+          if git diff --cached --quiet; then
+            echo "No contribution changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh ASCII contributions"
+          git pull --rebase
+          git push
