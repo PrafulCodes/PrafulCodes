@@ -25,6 +25,14 @@ A 20-year-old human trapped in the tech world, learning how things work, and try
 
 ---
 
+## 📊 GitHub Contributions
+
+<p align="center">
+  <img src="./fedora-ascii-contributions.svg" width="100%" alt="GitHub Contributions" />
+</p>
+
+---
+
 ### 📫 Connect With Me
 
 [LinkedIn](https://www.linkedin.com/in/praful-mohite) · [Instagram](https://www.instagram.com/prafulmohite.in) · [GitHub](https://github.com/PrafulCodes)
