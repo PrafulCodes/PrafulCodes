@@ -64,46 +64,87 @@ def draw(days, username):
     first = dates[0] - dt.timedelta(days=(dates[0].weekday()+1)%7)
     weeks = (dates[-1]-first).days//7+1
     total = sum(count for _,count in days.values())
-    palette = ["#57718c", "#62a0ea", "#83c5ff", "#b4e0ff", "#ffffff"]
-    glyphs = ["-", "+", "*", "#", "@"]
-    w, h = 1000, 268
-    start, step = 64, 17
-    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">',
-           '<title id="title">Fedora ASCII contribution history</title>',
-           f'<desc id="desc">{escape(username)}: {total} contributions from {dates[0]} to {dates[-1]}. Daily activity encoded by ASCII characters.</desc>',
-           '<rect width="100%" height="100%" rx="8" fill="#0e1622"/>',
-           '<g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13" fill="#a7bed8">']
-    def t(x,y,content,fill=None,size=None,extra=""):
-        attrs = (f' fill="{fill}"' if fill else "")+(f' font-size="{size}"' if size else "")
-        return f'<text x="{x}" y="{y}"{attrs} {extra}>{escape(content)}</text>'
-    out += [t(24,29,"praful@HypeLinux:~$ ./contributions", "#79c2ff", 15),
-            t(24,52,"OS: Fedora Linux  |  DE: KDE Plasma  |  Shell: Bash", "#afc8e4", 13),
-            t(24,77,f"[ {total:,} contributions ]  {dates[0]} to {dates[-1]}", "#e0edff", 14)]
+
+    palette = [
+        "#223248",
+        "#28558c",
+        "#397bc0",
+        "#63b1f0",
+        "#b2e2ff"
+    ]
+
+    w, h = 1000, 245
+    start, top, step, side = 55, 73, 17, 14
+
+    out = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">',
+        '<title id="title">Fedora contribution calendar</title>',
+        f'<desc id="desc">{escape(username)}: {total} contributions from {dates[0]} to {dates[-1]}.</desc>',
+        '<rect width="100%" height="100%" rx="10" fill="#101923"/>',
+        '<g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13" fill="#a9bdd4">'
+    ]
+
+    def text(x, y, value, color="#a9bdd4", size=13,
+             anchor="start", weight="normal"):
+        return f'<text x="{x}" y="{y}" fill="{color}" font-size="{size}" text-anchor="{anchor}" font-weight="{weight}">{escape(value)}</text>'
+
+    out += [
+        text(24,29,"praful@HypeLinux:~$ ./contributions","#81c7ff",14),
+        text(976,29,"FEDORA / KDE","#98b7d6",12,"end"),
+        text(24,52,f"{total:,} contributions in the last year",
+             "#ebf4ff",17,weight="bold")
+    ]
+
     for date in dates:
         if date.day == 1:
             col = (date-first).days//7
-            out.append(t(start+col*step,101,date.strftime("%b"),"#79a4cc",11))
-    for row,label in [(0,"Sun"),(1,"Mon"),(2,"Tue"),(3,"Wed"),(4,"Thu"),(5,"Fri"),(6,"Sat")]:
-        out.append(t(24,119+row*18,label,"#8da6bf",12))
-    for col in range(weeks):
-        out.append('<g>')
-        # Each column reveals in sequence, holds, then the loop starts again.
-        # Base visibility remains 1 for SVG renderers without animation support.
-        at = 0.02 + 0.42*col/max(1,weeks-1)
-        out.append(f'<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;{at:.5f};{at+.025:.5f};.97;1" dur="6s" repeatCount="indefinite"/>')
-        for row in range(7):
-            date = first+dt.timedelta(days=col*7+row)
-            if date not in days: continue
-            level,count = days[date]
-            out.append(t(start+col*step,119+row*18,glyphs[level],palette[level],18,'font-weight="bold"'))
-        out.append('</g>')
-    out.append(t(24,247,f"@{username}  |  Less", "#a7bed8",12))
-    for i,glyph in enumerate(glyphs):
-        out.append(t(235+28*i,247,glyph,palette[i],14))
-    out.append(t(376,247,"More", "#a7bed8",12))
-    out.append(t(976,247,"[ public activity ]","#789bc1",12,'text-anchor="end"'))
+            out.append(
+                text(start+col*step,66,date.strftime("%b"),size=11)
+            )
+
+    for row,label in [(1,"Mon"),(3,"Wed"),(5,"Fri")]:
+        out.append(text(24,top+row*step+11,label,size=11))
+
+    for date in dates:
+        delta = (date-first).days
+        col,row = divmod(delta,7)
+        level,count = days[date]
+
+        x = start+col*step
+        y = top+row*step
+
+        out.append(
+            f'<rect x="{x}" y="{y}" width="{side}" height="{side}" '
+            f'rx="2.5" fill="{palette[level]}" stroke="#39516a" '
+            f'stroke-width=".55"><title>{date}: {count} contributions'
+            f'</title></rect>'
+        )
+
+    scan_end = start+(weeks-1)*step
+
+    out.append(
+        f'<rect x="{start}" y="196" width="14" height="2" rx="1" '
+        f'fill="#81c7ff"><animate attributeName="x" '
+        f'values="{start};{scan_end};{start}" dur="8s" '
+        f'repeatCount="indefinite"/></rect>'
+    )
+
+    out += [
+        text(24,224,f"{dates[0]} to {dates[-1]}",size=12),
+        text(809,224,"Less",size=12),
+        text(976,224,"More",size=12,anchor="end")
+    ]
+
+    for i,color in enumerate(palette):
+        out.append(
+            f'<rect x="{848+17*i}" y="212" width="14" height="14" '
+            f'rx="2.5" fill="{color}" stroke="#39516a" stroke-width=".55"/>'
+        )
+
     out.append('</g></svg>')
+
     return "\n".join(out)+"\n"
+
 
 def main():
     ap=argparse.ArgumentParser()
