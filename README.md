@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/praful-wordmark.gif" width="100%" alt="Praful" />
+</p>
+
 ### 👋 Hey, I'm Praful Mohite
 
 A 20-year-old human trapped in the tech world, learning how things work, and trying to figure out what I'm trying to figure out.
@@ -13,7 +17,6 @@ A 20-year-old human trapped in the tech world, learning how things work, and try
 </p>
 
 ---
-
 ### 🏆 Hacktoberfest 2025
 
 <a href="https://holopin.io/@prafulcodes#badges">
