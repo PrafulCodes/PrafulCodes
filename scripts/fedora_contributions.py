@@ -64,8 +64,8 @@ def draw(days, username):
     first = dates[0] - dt.timedelta(days=(dates[0].weekday()+1)%7)
     weeks = (dates[-1]-first).days//7+1
     total = sum(count for _,count in days.values())
-    palette = ["#43617c", "#578fc6", "#75baff", "#a1d7ff", "#eefaff"]
-    glyphs = ["..", "::", "++", "##", "@@"]
+    palette = ["#57718c", "#62a0ea", "#83c5ff", "#b4e0ff", "#ffffff"]
+    glyphs = ["-", "+", "*", "#", "@"]
     w, h = 1000, 268
     start, step = 64, 17
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc">',
@@ -90,12 +90,12 @@ def draw(days, username):
         # Each column reveals in sequence, holds, then the loop starts again.
         # Base visibility remains 1 for SVG renderers without animation support.
         at = 0.02 + 0.42*col/max(1,weeks-1)
-        out.append(f'<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;{at:.5f};{at+.025:.5f};.97;1" dur="6s" repeatCount="indefinite"/>')
+        out.append(f'<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;{at:.5f};{at+.025:.5f};.97;1" dur="6s" repeatCount="indefinite"/>')
         for row in range(7):
             date = first+dt.timedelta(days=col*7+row)
             if date not in days: continue
             level,count = days[date]
-            out.append(t(start+col*step,119+row*18,glyphs[level],palette[level],13))
+            out.append(t(start+col*step,119+row*18,glyphs[level],palette[level],18,'font-weight="bold"'))
         out.append('</g>')
     out.append(t(24,247,f"@{username}  |  Less", "#a7bed8",12))
     for i,glyph in enumerate(glyphs):

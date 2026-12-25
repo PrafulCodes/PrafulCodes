@@ -26,540 +26,540 @@
 <text x="24" y="209" fill="#8da6bf" font-size="12" >Fri</text>
 <text x="24" y="227" fill="#8da6bf" font-size="12" >Sat</text>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.02000;0.04500;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="64" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="64" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="64" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="64" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="64" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="64" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="64" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.02000;0.04500;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="64" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="64" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="64" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="64" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="64" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="64" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="64" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.02808;0.05308;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="81" y="119" fill="#75baff" font-size="13" >++</text>
-<text x="81" y="137" fill="#75baff" font-size="13" >++</text>
-<text x="81" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="81" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="81" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="81" y="209" fill="#578fc6" font-size="13" >::</text>
-<text x="81" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.02808;0.05308;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="81" y="119" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="81" y="137" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="81" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="81" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="81" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="81" y="209" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="81" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.03615;0.06115;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="98" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="98" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="98" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="98" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="98" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="98" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="98" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.03615;0.06115;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="98" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="98" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="98" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="98" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="98" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="98" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="98" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.04423;0.06923;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="115" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="115" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="115" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="115" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="115" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="115" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="115" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.04423;0.06923;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="115" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="115" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="115" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="115" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="115" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="115" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="115" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.05231;0.07731;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="132" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="132" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="132" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="132" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="132" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="132" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="132" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.05231;0.07731;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="132" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="132" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="132" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="132" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="132" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="132" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="132" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.06038;0.08538;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="149" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="149" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="149" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="149" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="149" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="149" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="149" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.06038;0.08538;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="149" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="149" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="149" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="149" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="149" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="149" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="149" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.06846;0.09346;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="166" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="166" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="166" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="166" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="166" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="166" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="166" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.06846;0.09346;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="166" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="166" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="166" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="166" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="166" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="166" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="166" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.07654;0.10154;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="183" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="183" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="183" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="183" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="183" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="183" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="183" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.07654;0.10154;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="183" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="183" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="183" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="183" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="183" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="183" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="183" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.08462;0.10962;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="200" y="119" fill="#578fc6" font-size="13" >::</text>
-<text x="200" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="200" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="200" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="200" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="200" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="200" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.08462;0.10962;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="200" y="119" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="200" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="200" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="200" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="200" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="200" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="200" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.09269;0.11769;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="217" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="217" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="217" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="217" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="217" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="217" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="217" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.09269;0.11769;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="217" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="217" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="217" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="217" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="217" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="217" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="217" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.10077;0.12577;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="234" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="234" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="234" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="234" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="234" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="234" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="234" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.10077;0.12577;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="234" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="234" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="234" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="234" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="234" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="234" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="234" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.10885;0.13385;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="251" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="251" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="251" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="251" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="251" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="251" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="251" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.10885;0.13385;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="251" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="251" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="251" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="251" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="251" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="251" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="251" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.11692;0.14192;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="268" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="268" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="268" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="268" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="268" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="268" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="268" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.11692;0.14192;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="268" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="268" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="268" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="268" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="268" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="268" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="268" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.12500;0.15000;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="285" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="285" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="285" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="285" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="285" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="285" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="285" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.12500;0.15000;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="285" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="285" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="285" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="285" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="285" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="285" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="285" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.13308;0.15808;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="302" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="302" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="302" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="302" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="302" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="302" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="302" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.13308;0.15808;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="302" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="302" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="302" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="302" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="302" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="302" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="302" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.14115;0.16615;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="319" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="319" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="319" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="319" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="319" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="319" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="319" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.14115;0.16615;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="319" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="319" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="319" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="319" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="319" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="319" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="319" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.14923;0.17423;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="336" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="336" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="336" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="336" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="336" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="336" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="336" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.14923;0.17423;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="336" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="336" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="336" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="336" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="336" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="336" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="336" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.15731;0.18231;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="353" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="353" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="353" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="353" y="173" fill="#75baff" font-size="13" >++</text>
-<text x="353" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="353" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="353" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.15731;0.18231;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="353" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="353" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="353" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="353" y="173" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="353" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="353" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="353" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.16538;0.19038;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="370" y="119" fill="#578fc6" font-size="13" >::</text>
-<text x="370" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="370" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="370" y="173" fill="#75baff" font-size="13" >++</text>
-<text x="370" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="370" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="370" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.16538;0.19038;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="370" y="119" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="370" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="370" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="370" y="173" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="370" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="370" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="370" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.17346;0.19846;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="387" y="119" fill="#578fc6" font-size="13" >::</text>
-<text x="387" y="137" fill="#75baff" font-size="13" >++</text>
-<text x="387" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="387" y="173" fill="#75baff" font-size="13" >++</text>
-<text x="387" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="387" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="387" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.17346;0.19846;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="387" y="119" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="387" y="137" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="387" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="387" y="173" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="387" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="387" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="387" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.18154;0.20654;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="404" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="404" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="404" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="404" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="404" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="404" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="404" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.18154;0.20654;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="404" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="404" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="404" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="404" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="404" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="404" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="404" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.18962;0.21462;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="421" y="119" fill="#a1d7ff" font-size="13" >##</text>
-<text x="421" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="421" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="421" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="421" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="421" y="209" fill="#578fc6" font-size="13" >::</text>
-<text x="421" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.18962;0.21462;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="421" y="119" fill="#b4e0ff" font-size="18" font-weight="bold">#</text>
+<text x="421" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="421" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="421" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="421" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="421" y="209" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="421" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.19769;0.22269;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="438" y="119" fill="#578fc6" font-size="13" >::</text>
-<text x="438" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="438" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="438" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="438" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="438" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="438" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.19769;0.22269;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="438" y="119" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="438" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="438" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="438" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="438" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="438" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="438" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.20577;0.23077;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="455" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="455" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="455" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="455" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="455" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="455" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="455" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.20577;0.23077;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="455" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="455" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="455" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="455" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="455" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="455" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="455" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.21385;0.23885;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="472" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="472" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="472" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="472" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="472" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="472" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="472" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.21385;0.23885;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="472" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="472" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="472" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="472" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="472" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="472" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="472" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.22192;0.24692;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="489" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="489" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="489" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="489" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="489" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="489" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="489" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.22192;0.24692;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="489" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="489" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="489" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="489" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="489" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="489" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="489" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.23000;0.25500;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="506" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="506" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="506" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="506" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="506" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="506" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="506" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.23000;0.25500;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="506" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="506" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="506" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="506" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="506" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="506" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="506" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.23808;0.26308;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="523" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="523" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="523" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="523" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="523" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="523" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="523" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.23808;0.26308;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="523" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="523" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="523" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="523" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="523" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="523" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="523" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.24615;0.27115;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="540" y="119" fill="#578fc6" font-size="13" >::</text>
-<text x="540" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="540" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="540" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="540" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="540" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="540" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.24615;0.27115;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="540" y="119" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="540" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="540" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="540" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="540" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="540" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="540" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.25423;0.27923;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="557" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="557" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="557" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="557" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="557" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="557" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="557" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.25423;0.27923;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="557" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="557" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="557" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="557" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="557" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="557" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="557" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.26231;0.28731;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="574" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="574" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="574" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="574" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="574" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="574" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="574" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.26231;0.28731;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="574" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="574" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="574" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="574" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="574" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="574" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="574" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.27038;0.29538;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="591" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="591" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="591" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="591" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="591" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="591" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="591" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.27038;0.29538;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="591" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="591" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="591" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="591" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="591" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="591" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="591" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.27846;0.30346;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="608" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="608" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="608" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="608" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="608" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="608" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="608" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.27846;0.30346;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="608" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="608" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="608" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="608" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="608" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="608" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="608" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.28654;0.31154;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="625" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="625" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="625" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="625" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="625" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="625" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="625" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.28654;0.31154;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="625" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="625" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="625" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="625" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="625" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="625" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="625" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.29462;0.31962;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="642" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="642" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="642" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="642" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="642" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="642" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="642" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.29462;0.31962;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="642" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="642" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="642" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="642" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="642" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="642" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="642" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.30269;0.32769;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="659" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="659" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="659" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="659" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="659" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="659" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="659" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.30269;0.32769;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="659" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="659" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="659" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="659" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="659" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="659" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="659" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.31077;0.33577;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="676" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="676" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="676" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="676" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="676" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="676" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="676" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.31077;0.33577;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="676" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="676" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="676" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="676" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="676" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="676" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="676" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.31885;0.34385;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="693" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="693" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="693" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="693" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="693" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="693" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="693" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.31885;0.34385;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="693" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="693" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="693" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="693" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="693" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="693" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="693" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.32692;0.35192;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="710" y="119" fill="#578fc6" font-size="13" >::</text>
-<text x="710" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="710" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="710" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="710" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="710" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="710" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.32692;0.35192;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="710" y="119" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="710" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="710" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="710" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="710" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="710" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="710" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.33500;0.36000;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="727" y="119" fill="#578fc6" font-size="13" >::</text>
-<text x="727" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="727" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="727" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="727" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="727" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="727" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.33500;0.36000;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="727" y="119" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="727" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="727" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="727" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="727" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="727" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="727" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.34308;0.36808;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="744" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="744" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="744" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="744" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="744" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="744" y="209" fill="#578fc6" font-size="13" >::</text>
-<text x="744" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.34308;0.36808;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="744" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="744" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="744" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="744" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="744" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="744" y="209" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="744" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.35115;0.37615;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="761" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="761" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="761" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="761" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="761" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="761" y="209" fill="#578fc6" font-size="13" >::</text>
-<text x="761" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.35115;0.37615;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="761" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="761" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="761" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="761" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="761" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="761" y="209" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="761" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.35923;0.38423;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="778" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="778" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="778" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="778" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="778" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="778" y="209" fill="#578fc6" font-size="13" >::</text>
-<text x="778" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.35923;0.38423;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="778" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="778" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="778" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="778" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="778" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="778" y="209" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="778" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.36731;0.39231;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="795" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="795" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="795" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="795" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="795" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="795" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="795" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.36731;0.39231;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="795" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="795" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="795" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="795" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="795" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="795" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="795" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.37538;0.40038;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="812" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="812" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="812" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="812" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="812" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="812" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="812" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.37538;0.40038;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="812" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="812" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="812" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="812" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="812" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="812" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="812" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.38346;0.40846;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="829" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="829" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="829" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="829" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="829" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="829" y="209" fill="#75baff" font-size="13" >++</text>
-<text x="829" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.38346;0.40846;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="829" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="829" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="829" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="829" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="829" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="829" y="209" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="829" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.39154;0.41654;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="846" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="846" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="846" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="846" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="846" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="846" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="846" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.39154;0.41654;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="846" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="846" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="846" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="846" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="846" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="846" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="846" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.39962;0.42462;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="863" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="863" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="863" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="863" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="863" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="863" y="209" fill="#578fc6" font-size="13" >::</text>
-<text x="863" y="227" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.39962;0.42462;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="863" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="863" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="863" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="863" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="863" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="863" y="209" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="863" y="227" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.40769;0.43269;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="880" y="119" fill="#43617c" font-size="13" >..</text>
-<text x="880" y="137" fill="#43617c" font-size="13" >..</text>
-<text x="880" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="880" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="880" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="880" y="209" fill="#578fc6" font-size="13" >::</text>
-<text x="880" y="227" fill="#75baff" font-size="13" >++</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.40769;0.43269;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="880" y="119" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="880" y="137" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="880" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="880" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="880" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="880" y="209" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="880" y="227" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.41577;0.44077;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="897" y="119" fill="#75baff" font-size="13" >++</text>
-<text x="897" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="897" y="155" fill="#a1d7ff" font-size="13" >##</text>
-<text x="897" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="897" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="897" y="209" fill="#75baff" font-size="13" >++</text>
-<text x="897" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.41577;0.44077;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="897" y="119" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="897" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="897" y="155" fill="#b4e0ff" font-size="18" font-weight="bold">#</text>
+<text x="897" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="897" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="897" y="209" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="897" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.42385;0.44885;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="914" y="119" fill="#eefaff" font-size="13" >@@</text>
-<text x="914" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="914" y="155" fill="#578fc6" font-size="13" >::</text>
-<text x="914" y="173" fill="#578fc6" font-size="13" >::</text>
-<text x="914" y="191" fill="#75baff" font-size="13" >++</text>
-<text x="914" y="209" fill="#578fc6" font-size="13" >::</text>
-<text x="914" y="227" fill="#75baff" font-size="13" >++</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.42385;0.44885;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="914" y="119" fill="#ffffff" font-size="18" font-weight="bold">@</text>
+<text x="914" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="914" y="155" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="914" y="173" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="914" y="191" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="914" y="209" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="914" y="227" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.43192;0.45692;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="931" y="119" fill="#75baff" font-size="13" >++</text>
-<text x="931" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="931" y="155" fill="#eefaff" font-size="13" >@@</text>
-<text x="931" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="931" y="191" fill="#43617c" font-size="13" >..</text>
-<text x="931" y="209" fill="#43617c" font-size="13" >..</text>
-<text x="931" y="227" fill="#43617c" font-size="13" >..</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.43192;0.45692;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="931" y="119" fill="#83c5ff" font-size="18" font-weight="bold">*</text>
+<text x="931" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="931" y="155" fill="#ffffff" font-size="18" font-weight="bold">@</text>
+<text x="931" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="931" y="191" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="931" y="209" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="931" y="227" fill="#57718c" font-size="18" font-weight="bold">-</text>
 </g>
 <g>
-<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.44000;0.46500;.97;1" dur="6s" repeatCount="indefinite"/>
-<text x="948" y="119" fill="#eefaff" font-size="13" >@@</text>
-<text x="948" y="137" fill="#578fc6" font-size="13" >::</text>
-<text x="948" y="155" fill="#43617c" font-size="13" >..</text>
-<text x="948" y="173" fill="#43617c" font-size="13" >..</text>
-<text x="948" y="191" fill="#578fc6" font-size="13" >::</text>
-<text x="948" y="209" fill="#578fc6" font-size="13" >::</text>
+<animate attributeName="opacity" values="0.75;0.75;1;1;0.75" keyTimes="0;0.44000;0.46500;.97;1" dur="6s" repeatCount="indefinite"/>
+<text x="948" y="119" fill="#ffffff" font-size="18" font-weight="bold">@</text>
+<text x="948" y="137" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="948" y="155" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="948" y="173" fill="#57718c" font-size="18" font-weight="bold">-</text>
+<text x="948" y="191" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
+<text x="948" y="209" fill="#62a0ea" font-size="18" font-weight="bold">+</text>
 </g>
 <text x="24" y="247" fill="#a7bed8" font-size="12" >@PrafulCodes  |  Less</text>
-<text x="235" y="247" fill="#43617c" font-size="14" >..</text>
-<text x="263" y="247" fill="#578fc6" font-size="14" >::</text>
-<text x="291" y="247" fill="#75baff" font-size="14" >++</text>
-<text x="319" y="247" fill="#a1d7ff" font-size="14" >##</text>
-<text x="347" y="247" fill="#eefaff" font-size="14" >@@</text>
+<text x="235" y="247" fill="#57718c" font-size="14" >-</text>
+<text x="263" y="247" fill="#62a0ea" font-size="14" >+</text>
+<text x="291" y="247" fill="#83c5ff" font-size="14" >*</text>
+<text x="319" y="247" fill="#b4e0ff" font-size="14" >#</text>
+<text x="347" y="247" fill="#ffffff" font-size="14" >@</text>
 <text x="376" y="247" fill="#a7bed8" font-size="12" >More</text>
 <text x="976" y="247" fill="#789bc1" font-size="12" text-anchor="end">[ public activity ]</text>
 </g></svg>
