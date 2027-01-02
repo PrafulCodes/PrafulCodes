@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="245" viewBox="0 0 1000 245" role="img" aria-labelledby="title desc">
 <title id="title">Fedora contribution calendar</title>
-<desc id="desc">PrafulCodes: 585 contributions from 2025-12-28 to 2027-01-01.</desc>
+<desc id="desc">PrafulCodes: 585 contributions from 2025-12-28 to 2027-01-02.</desc>
 <rect width="100%" height="100%" rx="10" fill="#101923"/>
 <g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13" fill="#a9bdd4">
 <text x="24" y="29" fill="#81c7ff" font-size="14" text-anchor="start" font-weight="normal">praful@HypeLinux:~$ ./contributions</text>
@@ -392,8 +392,9 @@
 <rect x="939" y="124" width="14" height="14" rx="2.5" fill="#28558c" stroke="#39516a" stroke-width=".55"><title>2026-12-30: 3 contributions</title></rect>
 <rect x="939" y="141" width="14" height="14" rx="2.5" fill="#28558c" stroke="#39516a" stroke-width=".55"><title>2026-12-31: 4 contributions</title></rect>
 <rect x="939" y="158" width="14" height="14" rx="2.5" fill="#28558c" stroke="#39516a" stroke-width=".55"><title>2027-01-01: 5 contributions</title></rect>
+<rect x="939" y="175" width="14" height="14" rx="2.5" fill="#223248" stroke="#39516a" stroke-width=".55"><title>2027-01-02: 0 contributions</title></rect>
 <rect x="55" y="196" width="14" height="2" rx="1" fill="#81c7ff"><animate attributeName="x" values="55;939;55" dur="8s" repeatCount="indefinite"/></rect>
-<text x="24" y="224" fill="#a9bdd4" font-size="12" text-anchor="start" font-weight="normal">2025-12-28 to 2027-01-01</text>
+<text x="24" y="224" fill="#a9bdd4" font-size="12" text-anchor="start" font-weight="normal">2025-12-28 to 2027-01-02</text>
 <text x="809" y="224" fill="#a9bdd4" font-size="12" text-anchor="start" font-weight="normal">Less</text>
 <text x="976" y="224" fill="#a9bdd4" font-size="12" text-anchor="end" font-weight="normal">More</text>
 <rect x="848" y="212" width="14" height="14" rx="2.5" fill="#223248" stroke="#39516a" stroke-width=".55"/>
